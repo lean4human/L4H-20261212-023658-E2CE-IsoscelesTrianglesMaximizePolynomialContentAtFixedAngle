@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-023658-E2CE-IsoscelesTrianglesMaximizePolynomialContentAtFixedAngle",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\Omega\\subset\\mathbb C$ be the open interior of a nondegenerate triangle and let $dA$ denote planar area measure. For each positive integer $N$, let $P_N$ be the space of complex polynomials of degree at most $N$, including the zero polynomial. Define\n\n$$\\rho_N(\\Omega)=\\inf_{p\\in P_N}\\int_\\Omega |\\overline{z}-p(z)|^2\\,dA(z).$$\n\nFor every positive integer $N$ and every $\\theta\\in(0,\\pi)$, the unit-area isosceles triangle with apex angle $\\theta$ attains the maximum of $\\rho_N$ among all triangles of area one having $\\theta$ as an interior angle. In other words, if $I_\\theta$ is that isosceles triangle and $T$ is any triangle in the comparison class, then $\\rho_N(T)\\le \\rho_N(I_\\theta)$.",
+          "title": "The Kraus–Simanek conjecture on Bergman polynomial content of triangles with a fixed angle",
+          "value": "The conjecture tests whether equalizing the two sides at a prescribed angle maximizes the finite-degree approximation to torsional rigidity uniformly over all positive polynomial degrees."
+        },
+        "zh": {
+          "statement": "设 $\\Omega\\subset\\mathbb C$ 为一个非退化三角形的开内部，$dA$ 为平面面积测度。对每个正整数 $N$，用 $P_N$ 表示次数至多为 $N$ 的复系数多项式空间，其中包含零多项式。定义\n\n$$\\rho_N(\\Omega)=\\inf_{p\\in P_N}\\int_\\Omega |\\overline{z}-p(z)|^2\\,dA(z).$$\n\n对每个正整数 $N$ 和每个 $\\theta\\in(0,\\pi)$，在所有面积为一且有一个内角等于 $\\theta$ 的三角形中，以 $\\theta$ 为顶角的单位面积等腰三角形使 $\\rho_N$ 取得最大值。也就是说，若 $I_\\theta$ 是该等腰三角形，$T$ 是比较范围内的任意三角形，则 $\\rho_N(T)\\le \\rho_N(I_\\theta)$。",
+          "title": "克劳斯与西马内克关于固定内角三角形的伯格曼多项式含量猜想",
+          "value": "这个猜想考察，在固定内角的单位面积三角形中，使该角的两条邻边等长，能否对所有正整数次数都使扭转刚度的有限次近似量达到最大。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Adam Kraus",
+          "Brian Simanek"
+        ],
+        "locator": "Conjecture Two dot Nine on page nine of the first preprint version. The objective is defined on page two.",
+        "path": "README.md",
+        "prior_credit": "Adam Kraus and Brian Simanek posed the conjecture and proved the cases of polynomial degree one and two in Theorem Two dot Ten of the same preprint.",
+        "revision": "c8bb4a18f89ac56ba1ff0d5d21513798cd9e2bfc",
+        "sha256": "0f19063bdc175e7fcdffe1a2e8a5d1e2c2812fa3dfbd7206da3ee44f3c695781"
+      },
+      "state": "preparing",
+      "target_digest": "56886d92482a26a33075329027eafc6eb7fe1c663d83a19b8dd33a21dd2691b3"
+    }
+  }
 }
