@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Repeated or collinear vertices give an empty planar interior and hence zero area.",
+      "clause": "open_planar_triangle",
+      "conclusion": "Both arguments of the extremal comparison range over the open interiors specified by the manuscript.",
+      "definitions": "The interior of the real convex hull of the three vertices is their open planar triangle.",
+      "dependencies": "Mathlib supplies the real convex hull and topological interior of subsets of the complex plane.",
+      "hypotheses": "Planar volume one in the admissibility predicate makes the triangle nondegenerate.",
+      "nonvacuity": "Three noncollinear points span a nonempty open triangle. Scaling such a triangle can give area one.",
+      "quantifiers": "The candidate and the universal competitors each use a triple of complex vertices.",
+      "scope_and_credit": "The geometric domain specializes the bounded Jordan regions of page two to the triangles in Conjecture Two dot Nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The allowed space contains lower degrees and the zero polynomial, whose degree is bottom.",
+      "clause": "polynomial_degree_space",
+      "conclusion": "The infimum therefore searches exactly the approximation space specified in the preprint.",
+      "definitions": "The degree bounded subtype uses complex coefficients and allows each polynomial of degree at most the given degree.",
+      "dependencies": "Mathlib provides the degree bounded submodule and the natural degree bound with an added bottom.",
+      "hypotheses": "The outer conjecture restricts this degree parameter to the positive natural numbers.",
+      "nonvacuity": "The zero polynomial supplies an element of the approximation space for every degree in the target.",
+      "quantifiers": "For each fixed degree and triangle, the infimum ranges over every polynomial in the bounded degree space.",
+      "scope_and_credit": "The polynomial space comes from the definition on page two of the Kraus and Simanek preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The integral is nonnegative. Whether the triangle boundary is included has no effect because its line segments have planar area zero.",
+      "clause": "squared_approximation_error",
+      "conclusion": "The integral is the squared area square integrable error and its real infimum is the squared distance on page two.",
+      "definitions": "The complex star map is conjugation, polynomial evaluation is at the integration variable, and the complex norm is the modulus.",
+      "dependencies": "Mathlib supplies integration against restricted planar volume and the real infimum of the squared errors.",
+      "hypotheses": "Each compared triangle is bounded and measurable. For each polynomial the squared error is continuous and integrable on that triangle.",
+      "nonvacuity": "The zero polynomial provides a finite upper bound and nonnegativity supplies a lower bound on the family of errors.",
+      "quantifiers": "For each domain and degree the objective infimizes over the whole bounded degree space, integrating over the triangle.",
+      "scope_and_credit": "The preprint defines the content as a distance and its objective as the square. Squaring preserves the ordering of these nonnegative distances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero degree and the two angle endpoints are outside the statement. Right and obtuse angles remain within the interval.",
+      "clause": "degree_and_angle_range",
+      "conclusion": "For each such pair the same maximum attainment assertion must hold for the specified comparison class.",
+      "definitions": "The degree is natural, the angle is real and measured in radians, and the upper endpoint is real pi.",
+      "dependencies": "The natural numbers and the real constant pi supply the parameter bounds. No upper degree bound is imposed.",
+      "hypotheses": "The three implications impose positive degree, positive angle and angle strictly below pi.",
+      "nonvacuity": "Degree one is permitted, as is a right angle. A unit area isosceles triangle exists at every angle in the allowed interval.",
+      "quantifiers": "The theorem quantifies universally over the degree and angle before choosing any maximizing triangle.",
+      "scope_and_credit": "The positive degree convention uses the paper’s separate notation for natural indices including zero on page three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Unit area excludes flat or repeated configurations. The condition still handles a right angle by requiring a vanishing dot product.",
+      "clause": "unit_area_prescribed_angle",
+      "conclusion": "Cosine is injective from zero to pi, so the equation is equivalent to the prescribed angle at the distinguished vertex.",
+      "definitions": "The real and imaginary coordinate products sum to the planar dot product. The other side of the equation is the product of adjacent lengths times the cosine of the angle.",
+      "dependencies": "The correspondence uses Euclidean dot product geometry on the complex plane and the usual area of a triangle.",
+      "hypotheses": "The adjacent vectors are nonzero and the triangle has planar area one. The ambient angle lies strictly between zero and pi.",
+      "nonvacuity": "For every permitted angle, positive adjacent lengths can be chosen with product equal to two divided by its sine, giving area one.",
+      "quantifiers": "Every candidate and competitor must meet the admissibility conditions at its distinguished first vertex.",
+      "scope_and_credit": "Page nine fixes an interior angle. Quantifying over labeled vertex triples covers any choice of vertex at which that angle occurs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An equilateral candidate is included when the specified angle is sixty degrees, consistent with the definition on page six.",
+      "clause": "equal_sides_at_apex",
+      "conclusion": "The selected candidate is isosceles with the specified angle opposite the base, exactly as described on page nine.",
+      "definitions": "The equality compares the lengths of the two sides incident to the first vertex, leaving the opposite side as the base.",
+      "dependencies": "Complex norms give the Euclidean side lengths, and the two side area formula guarantees an admissible isosceles shape.",
+      "hypotheses": "The candidate satisfies the same unit area and prescribed first angle conditions as the competing triangles.",
+      "nonvacuity": "At the prescribed angle the positive common side length is obtained by taking the square root of the quotient of two by the angle’s sine.",
+      "quantifiers": "The three vertices of an eligible isosceles candidate are existentially quantified for each degree and angle.",
+      "scope_and_credit": "The preprint explicitly defines the base of an isosceles triangle on page six and fixes the angle opposite that base on page nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The nonstrict comparison permits equality. The intended scope is the stated maximum attainment for the isosceles shape.",
+      "clause": "attained_maximum",
+      "conclusion": "The competitor’s squared error is at most the value achieved by the candidate, so the candidate attains a maximum in the comparison class.",
+      "definitions": "The objective is computed on the open triangle of each triple with the same degree parameter on both sides.",
+      "dependencies": "All unit area isosceles triangles with the given apex angle have the same side lengths. Rigid motions preserve the error by a change of variable and a degree preserving change of approximating polynomial.",
+      "hypotheses": "The candidate is admissible and isosceles at the prescribed apex. Each competitor is only required to be admissible.",
+      "nonvacuity": "The candidate itself is admissible and competes with itself. The existence of a geometric candidate does not by itself establish the inequality.",
+      "quantifiers": "The universal degree and angle precede the existential candidate, which precedes the universal quantifier on competing triples.",
+      "scope_and_credit": "This is the all degree claim in Conjecture Two dot Nine. Theorem Two dot Ten treats degrees one and two within the same comparison class.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8c54284a2bcb3107ac97bf6e1a2d96ba1535d2be5367c1c6e54895cc9630a28c",
+  "repository": "lean4human/L4H-20261212-023658-E2CE-IsoscelesTrianglesMaximizePolynomialContentAtFixedAngle",
+  "reviewer_operation": "site-review-TI4EW3Ia8EvoYq8RArPH4xwZS6hqGtqLqEi7i4iDyQo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit accounts for the open planar triangle, the complex polynomial space, the squared approximation error and its area measure, the positive degree and angle interval, the unit area and prescribed vertex angle, the equal adjacent sides, and the attained global upper bound. These clauses cover the objective definition on page two and the complete maximum attainment question on page nine of the first preprint. The page nine theorem covers the first two degrees and the separately numbered polygon and fixed side questions have distinct hypotheses.",
+  "source_digest": "0f19063bdc175e7fcdffe1a2e8a5d1e2c2812fa3dfbd7206da3ee44f3c695781",
+  "target_id": "proposition"
+}
