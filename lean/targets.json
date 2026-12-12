@@ -24,6 +24,30 @@
           "value": "这个猜想考察，在固定内角的单位面积三角形中，使该角的两条邻边等长，能否对所有正整数次数都使扭转刚度的有限次近似量达到最大。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero degree is excluded by the positive degree convention of the preprint. The planar unit area assumption excludes coincident vertices and collinear triples. The angle interval excludes zero and pi while retaining right angles and the equilateral apex angle.",
+        "correspondence": {
+          "conclusion": "For each eligible degree and angle, there exists a unit area triangle whose sides incident to the prescribed angle have equal lengths. Its squared approximation error is at least the error of every unit area triangle with the prescribed angle.",
+          "correspondence": "Relabeling the vertices puts any occurrence of the prescribed angle first. The cosine is injective on the allowed angle interval, so the geometric constraint selects exactly the comparison class. The existential triangle and universal inequality together express attainment of the maximum.",
+          "definitions": "Page two identifies the objective as squared distance from complex conjugation to the complex polynomial space in the area square integrable norm. The target takes the real infimum of the corresponding integrals on the interiors of the real convex hulls of the three vertices.",
+          "hypotheses": "The natural degree is strictly positive, the real angle is strictly between zero and pi, and each open triangle has planar area one. The two adjacent vectors at the distinguished vertex are nonzero and their dot product equals the product of their lengths times the cosine of the prescribed angle.",
+          "reviewer": "site-review-TI4EW3Ia8EvoYq8RArPH4xwZS6hqGtqLqEi7i4iDyQo",
+          "scope": "The target follows the attainment wording of the paper’s adjacent theorem and uses a nonstrict comparison over the full conjectural degree range. The adjacent theorem supplies evidence for degrees one and two. The polygon nonattainment conjecture and the fixed side triangle problem have their own source locations and comparison classes.",
+          "source_statement": "Conjecture Two dot Nine on page nine of the first Kraus and Simanek preprint asks whether, at every positive degree and every prescribed interior angle, the unit area isosceles triangle with that apex angle maximizes the stated approximation quantity."
+        },
+        "dependencies": "Mathlib supplies complex conjugation, real convex hull, planar Lebesgue volume, the norm, the real infimum, bounded degree polynomials and integration. The conditionally complete real infimum corresponds to the squared distance because the errors are nonnegative and the zero polynomial supplies a finite value on each bounded triangle.",
+        "domains": "The degree is a positive natural number, angles are real and measured in radians, vertices and polynomial coefficients are complex, planar area is Lebesgue measure, and the infimum and the comparison are real valued.",
+        "evidence": {
+          "audit_sha256": "0ab2322b9d406d9943eb298bc496c2249a1109f0ce518e7e5fd8d0e877b10a61",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8c54284a2bcb3107ac97bf6e1a2d96ba1535d2be5367c1c6e54895cc9630a28c"
+        },
+        "nonvacuity": "For an interior angle its sine is positive. Take two rays making that angle. The common side length is the square root of the quotient of two by the sine of the angle. The area formula gives one, so the isosceles candidate and the comparison class are nonempty.",
+        "preparer": "site-publication-c8bb4a18f89ac56ba1ff0d5d21513798cd9e2bfc",
+        "reviewer": "site-review-TI4EW3Ia8EvoYq8RArPH4xwZS6hqGtqLqEi7i4iDyQo",
+        "source_sha256": "0f19063bdc175e7fcdffe1a2e8a5d1e2c2812fa3dfbd7206da3ee44f3c695781",
+        "target_digest": "56886d92482a26a33075329027eafc6eb7fe1c663d83a19b8dd33a21dd2691b3"
+      },
       "source": {
         "authors": [
           "Adam Kraus",
@@ -35,7 +59,7 @@
         "revision": "c8bb4a18f89ac56ba1ff0d5d21513798cd9e2bfc",
         "sha256": "0f19063bdc175e7fcdffe1a2e8a5d1e2c2812fa3dfbd7206da3ee44f3c695781"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "56886d92482a26a33075329027eafc6eb7fe1c663d83a19b8dd33a21dd2691b3"
     }
   }
